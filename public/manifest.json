@@ -1,0 +1,58 @@
+{
+    "name": "Police Kothay — Community Safety Alerts",
+    "short_name": "Police Kothay",
+    "description": "Community-driven road safety alert system. Report and verify traffic checkpoints, accidents, roadblocks, and congestion in real-time.",
+    "start_url": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#13141f",
+    "theme_color": "#13141f",
+    "categories": [
+        "navigation",
+        "social",
+        "utilities"
+    ],
+    "lang": "en",
+    "dir": "ltr",
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "screenshots": [],
+    "shortcuts": [
+        {
+            "name": "Add Report",
+            "short_name": "Report",
+            "description": "Add a new road safety report",
+            "url": "/?action=report",
+            "icons": [
+                {
+                    "src": "/icon-192.png",
+                    "sizes": "192x192"
+                }
+            ]
+        }
+    ]
+}
