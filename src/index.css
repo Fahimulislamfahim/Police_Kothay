@@ -278,3 +278,13 @@
 .map-click-mode .leaflet-grab {
   cursor: crosshair !important;
 }
+
+/* Hide scrollbar utility */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

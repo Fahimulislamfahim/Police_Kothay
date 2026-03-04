@@ -222,15 +222,15 @@ export default function MapView() {
 
             {/* Click mode indicator */}
             {isClickMode && (
-                <div className="absolute bottom-28 left-1/2 -translate-x-1/2 z-[1000] animate-slide-up">
-                    <div className="glass-card px-6 py-3 flex items-center gap-3">
-                        <div className="w-3 h-3 rounded-full bg-brand-500 animate-pulse"></div>
-                        <span className="text-sm font-medium text-dark-200">
-                            Tap on the map to place your report
+                <div className="absolute bottom-24 left-3 right-3 z-[1000] animate-slide-up">
+                    <div className="glass-card px-4 py-3 flex items-center gap-3 border-brand-500/20 bg-gradient-to-r from-brand-500/10 to-dark-900/80">
+                        <div className="w-2.5 h-2.5 rounded-full bg-brand-400 animate-pulse ring-4 ring-brand-400/20 flex-shrink-0"></div>
+                        <span className="text-sm font-medium text-dark-200 flex-1">
+                            Tap on the map to report
                         </span>
                         <button
                             onClick={() => setIsClickMode(false)}
-                            className="text-dark-400 hover:text-white text-sm ml-2"
+                            className="px-3 py-1 rounded-lg text-xs font-semibold text-red-400 bg-red-500/10 border border-red-500/20 hover:bg-red-500/20 transition-all"
                         >
                             Cancel
                         </button>

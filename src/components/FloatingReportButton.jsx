@@ -6,23 +6,25 @@ export default function FloatingReportButton({ isActive, onClick }) {
             onClick={onClick}
             id="add-report-button"
             className={`
-        absolute bottom-8 right-6 z-[1000]
-        w-14 h-14 rounded-2xl
-        flex items-center justify-center
+        absolute bottom-7 right-4 z-[1000]
+        flex items-center justify-center gap-2
         shadow-glow-lg
         transition-all duration-300 ease-out
-        active:scale-90
+        active:scale-90 font-semibold
         ${isActive
-                    ? 'bg-red-500 hover:bg-red-400 rotate-45 shadow-[0_0_30px_rgba(239,68,68,0.4)]'
-                    : 'bg-gradient-to-br from-brand-500 to-brand-600 hover:from-brand-400 hover:to-brand-500 hover:scale-105'
+                    ? 'w-12 h-12 rounded-xl bg-red-500 hover:bg-red-400 rotate-0 shadow-[0_0_30px_rgba(239,68,68,0.4)]'
+                    : 'h-12 px-5 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-600 hover:from-brand-400 hover:to-brand-500 hover:scale-105'
                 }
       `}
             title={isActive ? 'Cancel report' : 'Add report'}
         >
             {isActive ? (
-                <X size={24} className="text-white -rotate-45" />
+                <X size={22} className="text-white" />
             ) : (
-                <Plus size={24} className="text-white" />
+                <>
+                    <Plus size={20} className="text-white" />
+                    <span className="text-white text-sm tracking-wide">Report</span>
+                </>
             )}
 
             {/* Ripple effect when not active */}
